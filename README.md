@@ -98,7 +98,7 @@ The repository includes `.github/workflows/deploy-pages.yml`.
 1. Open **Settings → Pages** in the GitHub repository.
 2. Under **Build and deployment**, choose **GitHub Actions** as the source.
 3. Optionally add repository variables `VITE_COMFY_SERVER_URL` and `VITE_COMFY_PROXY` under **Settings → Secrets and variables → Actions → Variables**.
-4. Run **Deploy to GitHub Pages** from the Actions tab, or push to `main`.
+4. Run **Deploy to GitHub Pages** from the Actions tab.
 
 The workflow automatically builds with the repository subpath and publishes `dist`. GitHub Pages is static, so the same CORS or external reverse-proxy requirement applies.
 
